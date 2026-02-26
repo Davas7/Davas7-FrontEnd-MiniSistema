@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login de Clientes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="login-page">
+    <div class="login-container">
+        <h2>Login de Clientes</h2>
+        <img src="Assets/logo.png" alt="Logo da Empresa" style="height: 60px; margin-bottom: 20px;">
+        
+        <label for="loginEmail">E-mail:</label>
+        <input type="text" id="loginEmail" placeholder="Digite seu e-mail">
+        
+        <label for="loginPassword">Senha:</label>
+        <input type="password" id="loginPassword" placeholder="Digite sua senha">
+        
+        <div id="mensagemErro" class="mensagem-erro">Mensagem de erro</div>
+
+        <button onclick="realizarLogin()">Realizar Login</button>
+        <button type="button" onclick="document.getElementById('loginEmail').value = ''; document.getElementById('loginPassword').value = ''; document.getElementById('loginEmail').focus();">Limpar</button>
+
+        <a href="troca_senha.html" class="link">Esqueceu sua senha?</a>
+        <a href="cadastro.html" class="link">Cadastrar Novo Cliente</a>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

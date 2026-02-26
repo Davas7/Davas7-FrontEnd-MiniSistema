@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Troca de Senha de Clientes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <img src="Assets/logo.png" alt="Logo da Empresa" style="height: 60px;">
+        <h1>Troca de Senha de Clientes</h1>
+    </header>
+    <main troca-senha-page>
+        <form id="trocaSenhaForm">
+            <label for="loginEmail">E-mail:</label>
+            <input type="email" id="loginEmail" required>
+            <label for="newPassword">Nova Senha:</label>
+            <input type="password" id="newPassword" required>
+            <label for="confirmPassword">Confirme a Senha:</label>
+            <input type="password" id="confirmPassword" required>
+            <p class="instructions">A senha deve ter pelo menos 6 caracteres, incluindo uma letra maiúscula, um número e um caractere especial (@ # $ % & * ! ? / \ | - _ + . =).</p>
+            <button type="button" onclick="trocarSenha()">Trocar Senha</button>
+            <button type="reset" onclick="limparCampos()">Limpar</button>
+            <p><a href="login.html">Voltar para a tela de Login</a></p>
+        </form>
+    </main>
+    <script src="scripts.js"></script>
+</body>
+</html>

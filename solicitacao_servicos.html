@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitação de Serviços</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <img src="Assets/logo.png" alt="Logo da Empresa" style="height: 60px;">
+        <h1>Solicitação de Serviços</h1>
+    </header>
+    <main>
+        <!-- Informações do Usuário -->
+        <section id="userInfo">
+            <h2>Bem-vindo, Usuário</h2>
+            <p>Nome: <span id="usuarioNome"></span></p>
+            <p>Login (e-mail): <span id="usuarioEmail"></span></p>
+        </section>
+
+        <!-- Tabela de Solicitações de Serviços -->
+        <section class="table-section">
+            <h2>Solicitações de Serviços</h2>
+            <table id="tabelaServicos">
+                <thead>
+                    <tr>
+                        <th>Data do Pedido</th>
+                        <th>Número da Solicitação</th>
+                        <th>Serviço</th>
+                        <th>Status</th>
+                        <th>Preço</th>
+                        <th>Data Prevista de Realização</th>
+                        <th>Ação</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Conteúdo será preenchido pelo JavaScript -->
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Formulário para Nova Solicitação de Serviço -->
+        <section id="novaSolicitacao" class="form-section">
+            <h2>Nova Solicitação de Serviço</h2>
+            <form>
+                <label for="servico">Serviço de TI:</label>
+                <select id="servico" onchange="atualizarDetalhesServico()">
+                    <option value="consultoria">Consultoria em TI</option>
+                    <option value="desenvolvimento">Desenvolvimento de Software</option>
+                    <option value="suporte">Suporte Técnico</option>
+                </select>
+
+                <p>Preço: <span id="preco">R$ 200,00</span></p>
+                <p>Prazo de Atendimento: <span id="prazo">5 dias</span></p>
+                <p>Data Prevista de Atendimento: <span id="dataPrevista">20/12/2023</span></p>
+                <p>Status: <span id="status">Em Elaboração</span></p>
+                <button type="button" onclick="incluirSolicitacao()">Incluir Solicitação</button>
+            </form>
+        </section>
+
+        <!-- Botão Voltar para a página inicial -->
+        <button onclick="window.location.href='index.html'">Voltar</button> <!-- **highlight** -->
+    </main>
+    <footer>
+        <ul>
+            <li>Telefone: (11) 1234-5678</li>
+            <li>WhatsApp: (11) 98765-4321</li>
+            <li>Email: <a href="mailto:contato@empresa.com">contato@empresa.com</a></li>
+        </ul>
+        <address>Rua Exemplo, 123, São Paulo - SP</address>
+    </footer>
+    <script src="scripts.js"></script>
+</body>
+</html>

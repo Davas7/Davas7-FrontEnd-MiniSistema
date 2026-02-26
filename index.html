@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empresa de TI - Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <img src="Assets/logo.png" alt="Logo da Empresa" class="logo">
+        <h1>Bem-vindo à Empresa de Serviços de TI</h1>
+        <nav>
+            <a href="login.html" id="loginLink">Login de Clientes</a>
+            <a href="cadastro.html">Cadastrar Novo Cliente</a>
+            <a href="solicitacao_servicos.html" id="solicitacaoLink" style="display: none;">Solicitar Serviços</a>
+            <a href="#" id="logoutLink" onclick="logout()" style="display: none;">Sair</a> <!-- Link para logout -->
+        </nav>
+    </header>
+    <main class="home-page">
+        <section class="sobre">
+            <h2>Sobre Nós</h2>
+            <p>Somos uma empresa especializada em serviços de TI, com mais de 10 anos de experiência no mercado.</p>
+            <iframe src="https://www.youtube.com/embed/video_id" allowfullscreen></iframe>
+            <div class="galeria">
+                <img src="Assets/empresa.png" alt="Foto das instalações">
+                <img src="Assets/equipe.png" alt="Equipe">
+                <img src="Assets/projetos.png" alt="Projetos">
+                <img src="Assets/apresentacao.png" alt="Evento da Empresa">
+            </div>
+        </section>
+
+        <section class="servicos">
+            <h3>Nossos Serviços</h3>
+            <p>Oferecemos consultoria, desenvolvimento de software, e suporte técnico especializado.</p>
+        </section>
+
+        <section class="fundadores">
+            <h3>Fundadores</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Cargo</th>
+                        <th>Nome</th>
+                        <th>Breve CV</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>CEO</td>
+                        <td>João Silva</td>
+                        <td>Mais de 20 anos de experiência em TI.</td>
+                    </tr>
+                    <tr>
+                        <td>CTO</td>
+                        <td>Maria Oliveira</td>
+                        <td>Especialista em arquitetura de software.</td>
+                    </tr>
+                    <tr>
+                        <td>COO</td>
+                        <td>Carlos Santos</td>
+                        <td>Expert em operações e infraestrutura.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <footer>
+        <ul>
+            <li>Telefone: (11) 1234-5678</li>
+            <li>WhatsApp: (11) 98765-4321</li>
+            <li>Email: <a href="mailto:contato@empresa.com">contato@empresa.com</a></li>
+        </ul>
+        <address>Rua Exemplo, 123, São Paulo - SP</address>
+    </footer>
+    <script src="scripts.js"></script>
+</body>
+</html>
